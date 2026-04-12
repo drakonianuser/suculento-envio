@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/features/clientes/clientes.routes.ts"],
+  "sourcesContent": ["import { Routes } from '@angular/router';\n\nexport const clientesRoutes: Routes = [\n  {\n    path: '',\n    loadComponent: () =>\n      import('./pages/lista/clientes-lista.component').then(\n        (m) => m.ClientesListaComponent,\n      ),\n  },\n  {\n    path: 'nuevo',\n    loadComponent: () =>\n      import('./pages/formulario/clientes-formulario.component').then(\n        (m) => m.ClientesFormularioComponent,\n      ),\n  },\n  {\n    path: ':id/editar',\n    loadComponent: () =>\n      import('./pages/formulario/clientes-formulario.component').then(\n        (m) => m.ClientesFormularioComponent,\n      ),\n  },\n];\n"],
+  "mappings": ";;;AAEO,IAAM,iBAAyB;EACpC;IACE,MAAM;IACN,eAAe,MACb,OAAO,qBAAwC,EAAE,KAC/C,CAAC,MAAM,EAAE,sBAAsB;;EAGrC;IACE,MAAM;IACN,eAAe,MACb,OAAO,qBAAkD,EAAE,KACzD,CAAC,MAAM,EAAE,2BAA2B;;EAG1C;IACE,MAAM;IACN,eAAe,MACb,OAAO,qBAAkD,EAAE,KACzD,CAAC,MAAM,EAAE,2BAA2B;;;",
+  "names": []
+}

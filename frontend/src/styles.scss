@@ -1,1 +1,23 @@
+// 1. Variables y overrides de Bootstrap (DEBEN ir antes del import)
+@import 'styles/variables';
+
+// 2. Bootstrap
 @import 'bootstrap/scss/bootstrap';
+
+// 3. Bootstrap Icons
+@import 'bootstrap-icons/font/bootstrap-icons';
+
+// 3. CSS Custom Properties globales
+@import 'styles/tokens';
+
+// 4. Estilos base globales
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}

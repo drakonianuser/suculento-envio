@@ -12,6 +12,7 @@ export async function connectMySQL() {
     user: 'root',
     password: process.env.MYSQL_ROOT_PASSWORD || 'root',
     database: process.env.MYSQL_DATABASE || 'suculento_envio',
+    charset: 'utf8mb4',
     waitForConnections: true,
     connectionLimit: 10,
   });

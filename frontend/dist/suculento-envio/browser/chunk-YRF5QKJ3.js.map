@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/features/proveedores/proveedores.routes.ts"],
+  "sourcesContent": ["import { Routes } from '@angular/router';\n\nexport const proveedoresRoutes: Routes = [\n  {\n    path: '',\n    loadComponent: () =>\n      import('./pages/lista/proveedores-lista.component').then(\n        (m) => m.ProveedoresListaComponent,\n      ),\n  },\n  {\n    path: 'nuevo',\n    loadComponent: () =>\n      import('./pages/formulario/proveedores-formulario.component').then(\n        (m) => m.ProveedoresFormularioComponent,\n      ),\n  },\n  {\n    path: ':id/editar',\n    loadComponent: () =>\n      import('./pages/formulario/proveedores-formulario.component').then(\n        (m) => m.ProveedoresFormularioComponent,\n      ),\n  },\n];\n"],
+  "mappings": ";;;AAEO,IAAM,oBAA4B;EACvC;IACE,MAAM;IACN,eAAe,MACb,OAAO,qBAA2C,EAAE,KAClD,CAAC,MAAM,EAAE,yBAAyB;;EAGxC;IACE,MAAM;IACN,eAAe,MACb,OAAO,qBAAqD,EAAE,KAC5D,CAAC,MAAM,EAAE,8BAA8B;;EAG7C;IACE,MAAM;IACN,eAAe,MACb,OAAO,qBAAqD,EAAE,KAC5D,CAAC,MAAM,EAAE,8BAA8B;;;",
+  "names": []
+}

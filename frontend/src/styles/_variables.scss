@@ -1,0 +1,32 @@
+// ============================================================
+// Paleta de colores — Suculento Envío
+// ============================================================
+//
+//  #2D3E40  $color-dark     — Verde oscuro / fondo principal
+//  #387373  $color-primary  — Verde azulado / acción primaria
+//  #93BFB7  $color-light    — Verde claro / acento
+//  #97A6A0  $color-muted    — Gris verdoso / texto secundario
+//  #E4F2E7  $color-surface  — Menta muy claro / superficies / fondo alterno
+// ============================================================
+
+// --- Tokens base -----------------------------------------------
+$color-dark:    #2D3E40 !default;
+$color-primary: #387373 !default;
+$color-light:   #93BFB7 !default;
+$color-muted:   #97A6A0 !default;
+$color-surface: #E4F2E7 !default;
+
+// --- Sobreescritura de variables Bootstrap ---------------------
+$primary:   $color-primary !default;
+$secondary: $color-muted   !default;
+$light:     $color-surface !default;
+$dark:      $color-dark    !default;
+$info:      $color-light   !default;
+
+$body-bg:    $color-surface !default;
+$body-color: $color-dark    !default;
+
+$link-color:       $color-primary !default;
+$link-hover-color: $color-dark    !default;
+
+$font-family-base: 'Segoe UI', system-ui, -apple-system, sans-serif !default;

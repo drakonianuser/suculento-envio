@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node:*)",
+      "Bash(npm:*)",
+      "Bash(docker --version:*)",
+      "Bash(docker compose:*)",
+      "Bash(ng version:*)",
+      "Bash(cd /home/drakonian/proyects/universidad/suculento-envio/frontend && npx --no ng build 2>&1)",
+      "Bash(/usr/bin/env bash:*)",
+      "Bash(\"/mnt/c/Program Files/nodejs/node.exe\":*)",
+      "Bash(tail:*)",
+      "Bash(export NVM_DIR=\"$HOME/.nvm\" && source \"$NVM_DIR/nvm.sh\" && nvm install 22 2>&1)",
+      "Bash(export:*)",
+      "Bash(export NVM_DIR=\"$HOME/.nvm\" && source \"$NVM_DIR/nvm.sh\" && cd /home/drakonian/proyects/universidad/suculento-envio/frontend && npm install 2>&1)",
+      "Bash(export NVM_DIR=\"$HOME/.nvm\" && source \"$NVM_DIR/nvm.sh\" && npm run build 2>&1)",
+      "Bash(python3:*)",
+      "Bash(export NVM_DIR=\"$HOME/.nvm\" && source \"$NVM_DIR/nvm.sh\" && cd /home/drakonian/proyects/universidad/suculento-envio/backend && npm install 2>&1 | tail -5 && npx tsc --noEmit 2>&1)",
+      "Bash(. \"$HOME/.nvm/nvm.sh\" && cd /home/drakonian/proyects/universidad/suculento-envio/backend && npm install 2>&1 | tail -5 && npx tsc --noEmit 2>&1)",
+      "Bash(bash:*)",
+      "Bash(find /home/drakonian/proyects/universidad/suculento-envio -not -path */node_modules/* -not -path */.git/* -not -path */dist/* -type f -o -type d)",
+      "Bash(grep -E '\\\\.\\(env|yml|yaml|ts|js\\)$')",
+      "Bash(npx ng:*)",
+      "Bash(npx tsc:*)",
+      "Bash(grep:*)",
+      "Bash(cd:*)",
+      "Bash(find /home/drakonian/proyects/universidad/suculento-envio/frontend/src/app/features/empleados -name *.ts -o -name *.html)",
+      "Bash(find /home/drakonian/proyects/universidad/suculento-envio -name *not-found* -o -name *404*)",
+      "Bash(find /home/drakonian/proyects/universidad/suculento-envio/frontend/src -iname *404* -o -iname *not-found* -o -iname *error*)",
+      "Bash(echo \"Exit: $?\")",
+      "Bash(docker volume:*)"
+    ]
+  }
+}

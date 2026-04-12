@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/features/ventas/ventas.routes.ts"],
+  "sourcesContent": ["import { Routes } from '@angular/router';\n\nexport const ventasRoutes: Routes = [\n  {\n    path: '',\n    loadComponent: () =>\n      import('./pages/lista/ventas-lista.component').then(\n        (m) => m.VentasListaComponent,\n      ),\n  },\n  {\n    path: 'nuevo',\n    loadComponent: () =>\n      import('./pages/formulario/ventas-formulario.component').then(\n        (m) => m.VentasFormularioComponent,\n      ),\n  },\n];\n"],
+  "mappings": ";;;AAEO,IAAM,eAAuB;EAClC;IACE,MAAM;IACN,eAAe,MACb,OAAO,qBAAsC,EAAE,KAC7C,CAAC,MAAM,EAAE,oBAAoB;;EAGnC;IACE,MAAM;IACN,eAAe,MACb,OAAO,qBAAgD,EAAE,KACvD,CAAC,MAAM,EAAE,yBAAyB;;;",
+  "names": []
+}

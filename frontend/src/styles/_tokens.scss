@@ -1,0 +1,19 @@
+// ============================================================
+// CSS Custom Properties — accesibles desde cualquier componente
+// ============================================================
+:root {
+  --color-dark:    #2D3E40;
+  --color-primary: #387373;
+  --color-light:   #93BFB7;
+  --color-muted:   #97A6A0;
+  --color-surface: #E4F2E7;
+
+  // Aliases semánticos
+  --color-text:           var(--color-dark);
+  --color-text-secondary: var(--color-muted);
+  --color-bg:             var(--color-surface);
+  --color-bg-alt:         #ffffff;
+  --color-border:         var(--color-light);
+  --color-action:         var(--color-primary);
+  --color-action-hover:   var(--color-dark);
+}

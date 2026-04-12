@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/core/services/catalogo.service.ts"],
+  "sourcesContent": ["import { Injectable, inject } from '@angular/core';\nimport { HttpClient } from '@angular/common/http';\nimport { Observable } from 'rxjs';\nimport { environment } from '../../../environments/environment';\nimport type { TipoDocumento, Cargo, Perfil } from '../../shared/models/catalogo.model';\n\n@Injectable({ providedIn: 'root' })\nexport class CatalogoService {\n  private readonly http = inject(HttpClient);\n  private readonly url = `${environment.apiUrl}/catalogos`;\n\n  getTiposDocumento(): Observable<TipoDocumento[]> {\n    return this.http.get<TipoDocumento[]>(`${this.url}/documentos`);\n  }\n\n  getCargos(): Observable<Cargo[]> {\n    return this.http.get<Cargo[]>(`${this.url}/cargos`);\n  }\n\n  getPerfiles(): Observable<Perfil[]> {\n    return this.http.get<Perfil[]>(`${this.url}/perfiles`);\n  }\n}\n"],
+  "mappings": ";;;;;;;;;;;;AAOM,IAAO,kBAAP,MAAO,iBAAe;EACT,OAAO,OAAO,UAAU;EACxB,MAAM,GAAG,YAAY,MAAM;EAE5C,oBAAiB;AACf,WAAO,KAAK,KAAK,IAAqB,GAAG,KAAK,GAAG,aAAa;EAChE;EAEA,YAAS;AACP,WAAO,KAAK,KAAK,IAAa,GAAG,KAAK,GAAG,SAAS;EACpD;EAEA,cAAW;AACT,WAAO,KAAK,KAAK,IAAc,GAAG,KAAK,GAAG,WAAW;EACvD;;qCAdW,kBAAe;EAAA;4EAAf,kBAAe,SAAf,iBAAe,WAAA,YADF,OAAM,CAAA;;;sEACnB,iBAAe,CAAA;UAD3B;WAAW,EAAE,YAAY,OAAM,CAAE;;;",
+  "names": []
+}
